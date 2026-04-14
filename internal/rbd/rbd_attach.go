@@ -393,7 +393,7 @@ func appendKRbdDeviceTypeAndOptions(cmdArgs []string, userOptions string) []stri
 	// Enable mapping and unmapping images from a non-initial network
 	// namespace (e.g. for Multus CNI).  The network namespace must be
 	// owned by the initial user namespace.
-	cmdArgs = append(cmdArgs, "--device-type", accessTypeKRbd, "--options", "noudev")
+	cmdArgs = append(cmdArgs, "--device-type", accessTypeKRbd, "--options", "noudev,ms_mode=legacy")
 
 	if userOptions != "" {
 		// userOptions is appended after, possibly overriding the above

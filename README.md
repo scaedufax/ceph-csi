@@ -26,6 +26,12 @@ This repo contains the Ceph
 driver for RBD, CephFS and Kubernetes sidecar deployment YAMLs to support CSI
 functionality:  provisioner, attacher, resizer, driver-registrar and snapshotter.
 
+## On Update
+```
+ENV_CSI_IMAGE_NAME="ghcr.io/scaedufax/ceph-csi" make image-cephcsi
+ENV_CSI_IMAGE_NAME="ghcr.io/scaedufax/ceph-csi" make push-image-cephcsi
+```
+
 ## Overview
 
 Ceph CSI plugins implement an interface between a CSI-enabled Container Orchestrator
